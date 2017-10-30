@@ -1,4 +1,4 @@
-## Full Streaming ➡ http://bit.ly/2xvT2Zk
+## Full Streaming ➡ 
 
 
 * Release : 2017-10-25
